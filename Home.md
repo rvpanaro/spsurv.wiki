@@ -10,4 +10,4 @@ library(devtools)
 
 - Just use the code bellow to install the spsurv package.
 
-install_github("rvpanaro/spsurv").
+install_github("rvpanaro/spsurv")
