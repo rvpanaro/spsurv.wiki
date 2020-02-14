@@ -17,12 +17,12 @@ data("larynx")
 library(spsurv)
 
 ## Maximum Likelihood
-fit <- spsurv::spbp(Surv(time, delta)~age+factor(stage),
+fit <- spbp(Surv(time, delta)~age+factor(stage),
                     approach = "mle",  data = larynx)
 summary(fit)      
 
 ## NUTS sampling (Bayesian)
-fit2 <- spsurv::spbp(Surv(time, delta)~age+factor(stage),
+fit2 <- spbp(Surv(time, delta)~age+factor(stage),
                      approach = "bayes",  data = larynx,
                      iter = 2000, chains = 1, warmup = 1000)
 summary(fit2)
