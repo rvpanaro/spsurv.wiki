@@ -1,9 +1,9 @@
 The *spsurv* package was designed to contribute with a flexible set of semi-parametric survival regression modelings, including proportional hazards (PH), proportional odds (PO), and accelerated failure time (AFT) models for right-censored data.
 
 - Install and load the *spsurv* package using the devtools package.
-
+```r
 install.packages("devtools")
-
+```
 library(devtools)
 install_github("rvpanaro/spsurv")
 
